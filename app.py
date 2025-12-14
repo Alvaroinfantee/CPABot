@@ -94,7 +94,7 @@ except Exception:
 MODEL_ID = "grok-4"  # reasoning flagship
 DGII_COLLECTION_ID = "collection_d371b132-6d2c-40a9-93ce-7e51ce1dc211"
 # Hardcode your API key here; env var XAI_API_KEY will override if set.
-HARDCODED_XAI_API_KEY = "xai-9Qwm3M8WJJ7Dsh9ID88ifwgjwlRCSUi4ZH5tb3I6tc7ggq0mcB6z1SeOOYnDjUFECDmFDCdaIvwZURvr"
+HARDCODED_XAI_API_KEY = "xai-9Qwm3M8WJJ7Dsh9ID88ifwgjUi4ZH5tb3I6tc7ggq0mcB6z1SeOOYnDjUFECDmFDCdaIvwZURvr"
 XAI_API_KEY = os.getenv("XAI_API_KEY") or HARDCODED_XAI_API_KEY
 if not XAI_API_KEY:
     raise RuntimeError("Configure your xAI API key in HARDCODED_XAI_API_KEY or env XAI_API_KEY")
