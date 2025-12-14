@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>CPA Virtual DGII (Grok)</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="top-bar">
+      <h1>CPA Virtual DGII  Grok-4</h1>
+      <span class="tag">Colección: collection_d371b132-6d2c-40a9-93ce-7e51ce1dc211</span>
+    </header>
+
+    <main class="layout">
+      <!-- Chat -->
+      <section class="chat-panel">
+        <div id="messages" class="messages"></div>
+
+        <form id="chat-form" class="chat-input">
+          <textarea
+            id="chat-text"
+            rows="2"
+            placeholder="Escribe aquí tus dudas sobre IT-1, IR-17, IR-2, etc..."
+          ></textarea>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+
+      <!-- Sidebar: archivos & export -->
+      <aside class="side-panel">
+        <div class="card">
+          <h2>Documentos</h2>
+
+          <div id="dropzone" class="dropzone">
+            <p>Arrastra y suelta archivos aquí</p>
+            <p class="hint">606  607  608  609  Excel  CSV  PDF  TXT</p>
+            <input id="file-input" type="file" multiple />
+          </div>
+
+          <ul id="file-list" class="file-list"></ul>
+        </div>
+
+        <div class="card">
+          <h2>Reportes DGII</h2>
+          <p class="hint">
+            Cuando ya hayas cargado todos los documentos y respondido las preguntas
+            del contador virtual, genera los formularios y estados:
+          </p>
+          <button id="generate-btn" class="primary-btn">
+            Generar Excel + PDF
+          </button>
+
+          <div id="download-links" class="downloads" hidden>
+            <a id="excel-link" href="#" target="_blank">Descargar Excel DGII</a>
+            <a id="pdf-link" href="#" target="_blank">Descargar PDF DGII</a>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>
